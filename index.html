@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hitung Pendapatan Driver Shopee</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>💰 Hitung Pendapatan Driver Shopee</h1>
+  <table id="tabelPendapatan">
+    <thead>
+      <tr>
+        <th>Hari</th>
+        <th>Pendapatan (Rp)</th>
+        <th>Bensin (Rp)</th>
+        <th>Makan (Rp)</th>
+        <th>Bersih (Rp)</th>
+      </tr>
+    </thead>
+    <tbody id="isiTabel"></tbody>
+    <tfoot>
+      <tr class="total">
+        <td>Total Mingguan</td>
+        <td id="totalPendapatan">0</td>
+        <td id="totalBensin">0</td>
+        <td id="totalMakan">0</td>
+        <td id="totalBersih">0</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <button onclick="resetData()">🔄 Reset Data</button>
+
+  <canvas id="grafikPendapatan"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
